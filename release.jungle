@@ -1,0 +1,3 @@
+project.manifest = manifest.xml
+base.excludeAnnotations = demo;log
+base.sourcePath = source

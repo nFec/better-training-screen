@@ -1,0 +1,7 @@
+<properties>
+    <property id="ftp" type="number">0</property>
+    <property id="themeV3" type="number">0</property>
+    <property id="fontSizeV3" type="number">1</property>
+    <property id="powerAvgS" type="number">5</property>
+    <property id="tpSingle" type="boolean">true</property>
+</properties>

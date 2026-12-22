@@ -1,0 +1,8 @@
+bin/
+*.der
+*.pem
+# Watch logs (personal training data)
+*.TXT
+*.YML
+*.BAK
+.DS_Store

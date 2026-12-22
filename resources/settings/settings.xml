@@ -1,0 +1,31 @@
+<settings>
+    <setting propertyKey="@Properties.themeV3" title="@Strings.ThemeTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.ThemeStandard</listEntry>
+            <listEntry value="1">@Strings.ThemeContrast</listEntry>
+            <listEntry value="2">@Strings.ThemeLight</listEntry>
+            <listEntry value="3">@Strings.ThemeBlueOrange</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.fontSizeV3" title="@Strings.FontSizeTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.SizeNormal</listEntry>
+            <listEntry value="1">@Strings.SizeLarge</listEntry>
+            <listEntry value="2">@Strings.SizeXLarge</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.ftp" title="@Strings.FtpTitle">
+        <settingConfig type="numeric" min="0" max="1500" />
+    </setting>
+    <setting propertyKey="@Properties.powerAvgS" title="@Strings.PowerAvgTitle">
+        <settingConfig type="list">
+            <listEntry value="1">@Strings.PowerAvg1</listEntry>
+            <listEntry value="3">@Strings.PowerAvg3</listEntry>
+            <listEntry value="5">@Strings.PowerAvg5</listEntry>
+            <listEntry value="10">@Strings.PowerAvg10</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.tpSingle" title="@Strings.TpSingleTitle">
+        <settingConfig type="boolean" />
+    </setting>
+</settings>

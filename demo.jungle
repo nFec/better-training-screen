@@ -1,0 +1,3 @@
+project.manifest = manifest.xml
+base.excludeAnnotations = nodemo;nolog
+base.sourcePath = source
