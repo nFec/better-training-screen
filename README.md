@@ -116,7 +116,7 @@ The sideload build writes all raw step fields to `GARMIN/Apps/LOGS/BTS.TXT` when
 
 ## Contributing
 
-Issues and pull requests are welcome on [Codeberg](https://codeberg.org/trailwerk/better-training-screen).
+Issues and pull requests are welcome on [GitHub](https://github.com/nFec/better-training-screen).
 
 ## License
 
