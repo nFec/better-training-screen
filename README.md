@@ -8,7 +8,14 @@ German: [README.de.md](README.de.md)
 
 ## Why this exists
 
-I run structured workouts from TrainingPeaks on a Forerunner 965. The built-in workout screens didn't work for me: small text, and targets shown as wide ranges, so almost any pace counted as "on target". This field shows what I want during an interval and nothing else:
+I run structured workouts from TrainingPeaks on a Forerunner 965. The built-in workout screens didn't work for me:
+
+- it was unclear whether a value was the average or the current one
+- nothing could be adjusted
+- the target range was hard to see
+- there was no view of the previous or next step
+
+This field shows what I want during an interval and nothing else:
 
 - the current step: name, target, time or distance left, my average for this step
 - the live value, coloured green or red, with an arrow saying faster or slower

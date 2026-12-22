@@ -8,7 +8,14 @@ English, mit Details zu Build und Code: [README.md](README.md)
 
 ## Warum es das gibt
 
-Ich laufe strukturierte Einheiten aus TrainingPeaks auf einer Forerunner 965. Die eingebauten Trainingsseiten passten für mich nicht. Die Schrift war klein. Ziele kamen als breite Bereiche an, sodass fast jedes Tempo als „im Ziel“ galt. Dieses Feld zeigt im Intervall genau das, was ich brauche, und sonst nichts:
+Ich laufe strukturierte Einheiten aus TrainingPeaks auf einer Forerunner 965. Die eingebauten Trainingsseiten passten für mich nicht:
+
+- unklar, ob ein Wert der Schnitt oder der aktuelle Wert ist
+- nichts einstellbar
+- der Zielbereich war schwer zu erkennen
+- keine Sicht auf die vorige oder nächste Stufe
+
+Dieses Feld zeigt im Intervall genau das, was ich brauche, und sonst nichts:
 
 - die aktuelle Stufe: Name, Ziel, verbleibende Zeit oder Strecke, mein Schnitt in dieser Stufe
 - den Live-Wert, grün oder rot, mit Pfeil für schneller oder langsamer
